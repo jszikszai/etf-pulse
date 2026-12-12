@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-11",
-  "status": "Előzetes értékelés · VWCE-forráseltérés",
+  "reportDate": "2026-12-12",
+  "status": "Hétvégi jelentés · manuális publikálási teszt · előzetes történeti adatok",
   "history": [
     [
       "2026-11-02",
@@ -214,9 +214,9 @@
       0
     ]
   ],
-  "market": "A december 11-i jelentés szerint az ázsiai és európai piacok gyengültek, az amerikai piacok napközben javultak. A forint gyengülése részben ellensúlyozta az ETF-ek euróban számított veszteségét.",
-  "lesson": "Az euróban és forintban számított hozam akár ellentétes irányú is lehet.",
-  "dividendNote": "VHYL: új kifizetés nem igazolt a jelentésben. VWCE: felhalmozó.",
-  "note": "* A VWCE 165,00 eurós értéke előzetes; alternatív közölt értékek: 164,98 és 164,48 EUR.",
+  "market": "Szombaton nincs új kereskedési adat. A december 12-i jelentés szerint pénteken az amerikai technológiai részvények részben visszapattantak, Európában és Ázsiában gyengébb volt a hangulat. A forint gyengülése mérsékelte a portfólió veszteségét.",
+  "lesson": "Az euróban csökkenő ETF-árfolyam mellett a forintban számított pozícióérték emelkedhet: pénteken a VWCE esetében ez történt.",
+  "dividendNote": "VHYL: a jelentés szerint a következő várható ex-dividend dátum december 17.; új kifizetés nincs igazolva. VWCE: felhalmozó. Készpénz: 0 Ft.",
+  "note": "Manuális publikálási teszt a már tárolt adatsorral, új árfolyamadat nélkül. A december 12-i jelentés szerint a december 11-i VWCE 165,00 EUR értéket több forrás megerősítette; december 3-ra továbbra is forráseltérés áll fenn (170,58 és 170,78 EUR). A történeti adatsor és az adatlicenc nem teljes körűen ellenőrzött. A korábbi sorok változatlanok.",
   "preliminary": true
 }
