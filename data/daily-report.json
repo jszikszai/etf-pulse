@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-13",
-  "status": "Vasárnapi jelentés · pénteki záróárak megerősítve · előzetes történeti adatsor",
+  "reportDate": "2026-12-14",
+  "status": "December 14-i záróárakkal frissítve · előzetes történeti adatsor",
   "history": [
     [
       "2026-11-02",
@@ -212,11 +212,18 @@
       165,
       368.43,
       0
+    ],
+    [
+      "2026-12-14",
+      81.84,
+      164.52,
+      368.15,
+      0
     ]
   ],
-  "market": "Vasárnap nincs új kereskedési adat. Pénteken az amerikai részvénypiac részben stabilizálódott, a következő héten a jegybanki döntések és a technológiai vállalatok eredményei kerülnek előtérbe. Forrás: Reuters, 2026-12-11.",
-  "lesson": "A hétvégi változatlan érték nem új piaci árfolyam, hanem az utolsó kereskedési nap értékelése.",
-  "dividendNote": "Új osztalékjóváírás nem igazolt; a korábbi jelentés december 17-i várható jogosultsági dátumot jelzett, amelyet ma nem sikerült hivatalosan megerősíteni. Készpénz: 0 Ft.",
-  "note": "A december 11-i VHYL és VWCE záróárakat, valamint az ECB referenciaárfolyamot a mai ellenőrzés megerősítette. Új kereskedési adat nincs; a már tárolt történeti sorok változatlanok. A teljes történeti adatsor és az adatlicenc nem teljes körűen ellenőrzött.",
+  "market": "A két ETF euróban számított záróára csökkent, a forint erősödése tovább csökkentette a forintértéket. Források: https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; ECB.",
+  "lesson": "A részvényárfolyam és a devizaárfolyam hatása összeadódhat.",
+  "dividendNote": "Új osztalékjóváírás nem igazolt; korábbi nyilvántartott készpénz 0 Ft.",
+  "note": "A december 14-i árak a jelentés ismételt ellenőrzésében szereplő adatok. A teljes történeti adatsor és az adatlicenc nem teljes körűen ellenőrzött. A korábbi sorok és a bázis változatlanok.",
   "preliminary": true
 }
