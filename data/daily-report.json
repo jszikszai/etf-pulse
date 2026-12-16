@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-14",
-  "status": "December 14-i záróárakkal frissítve · előzetes történeti adatsor",
+  "reportDate": "2026-12-16",
+  "status": "December 15-i záróárak pótolva; december 16-i ETF-záróárak még nem igazoltak",
   "history": [
     [
       "2026-11-02",
@@ -219,11 +219,18 @@
       164.52,
       368.15,
       0
+    ],
+    [
+      "2026-12-15",
+      80.5,
+      161.92,
+      368.45,
+      0
     ]
   ],
-  "market": "A két ETF euróban számított záróára csökkent, a forint erősödése tovább csökkentette a forintértéket. Források: https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; ECB.",
-  "lesson": "A részvényárfolyam és a devizaárfolyam hatása összeadódhat.",
-  "dividendNote": "Új osztalékjóváírás nem igazolt; korábbi nyilvántartott készpénz 0 Ft.",
-  "note": "A december 14-i árak a jelentés ismételt ellenőrzésében szereplő adatok. A teljes történeti adatsor és az adatlicenc nem teljes körűen ellenőrzött. A korábbi sorok és a bázis változatlanok.",
+  "market": "Reuters december 16.: amerikai technológiai részvények napközben javultak, európai és ázsiai piacokon gyengeség. ECB EUR/HUF 367,48. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+  "lesson": "A napközbeni jegyzés nem végleges záróár.",
+  "dividendNote": "Nyilvántartott készpénz 0 Ft; új jóváírás nem igazolt.",
+  "note": "December 15: https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; ECB. December 16-i hiányos adatok nem kerültek a history tömbbe. Korábbi adatok és adatlicenc teljes körű ellenőrzése nyitott.",
   "preliminary": true
 }
