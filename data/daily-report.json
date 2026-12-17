@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-16",
-  "status": "December 15-i záróárak pótolva; december 16-i ETF-záróárak még nem igazoltak",
+  "reportDate": "2026-12-17",
+  "status": "December 16-i záróárak pótolva; december 17-i VHYL záróár még nem igazolt",
   "history": [
     [
       "2026-11-02",
@@ -226,11 +226,18 @@
       161.92,
       368.45,
       0
+    ],
+    [
+      "2026-12-16",
+      80.32,
+      161.68,
+      367.48,
+      0
     ]
   ],
-  "market": "Reuters december 16.: amerikai technológiai részvények napközben javultak, európai és ázsiai piacokon gyengeség. ECB EUR/HUF 367,48. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
-  "lesson": "A napközbeni jegyzés nem végleges záróár.",
-  "dividendNote": "Nyilvántartott készpénz 0 Ft; új jóváírás nem igazolt.",
-  "note": "December 15: https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; ECB. December 16-i hiányos adatok nem kerültek a history tömbbe. Korábbi adatok és adatlicenc teljes körű ellenőrzése nyitott.",
+  "market": "Reuters december 17.: technológiai részvények vezette emelkedés, ECB 25 bázispontos kamatemelés. https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+  "lesson": "Az osztalékjogosultság és a készpénz jóváírása külön esemény.",
+  "dividendNote": "VHYL ex-dividend 2026-12-17, 0,530786 USD/egység, várható kifizetés december 29. (az előzetes Vanguard naptár január 4-et jelöl); készpénz még 0 Ft. https://dividendregistry.com/dividends/VHYL/",
+  "note": "December 16: Stock Analysis Amsterdam/Xetra záróárak; ECB 367,48. December 17: ECB 365,68; VWCE 166,46 záróár, VHYL 80,99 csak 17:24-es jegyzés, ezért a mai sor nem került a history tömbbe. Korábbi adatok és adatlicenc teljes körű ellenőrzése nyitott.",
   "preliminary": true
 }
