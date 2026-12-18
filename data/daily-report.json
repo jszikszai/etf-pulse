@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-17",
-  "status": "December 16-i záróárak pótolva; december 17-i VHYL záróár még nem igazolt",
+  "reportDate": "2026-12-18",
+  "status": "December 17-i záróárak pótolva; december 18-i VHYL záróár nem igazolt",
   "history": [
     [
       "2026-11-02",
@@ -233,11 +233,18 @@
       161.68,
       367.48,
       0
+    ],
+    [
+      "2026-12-17",
+      80.98,
+      166.46,
+      365.68,
+      0
     ]
   ],
-  "market": "Reuters december 17.: technológiai részvények vezette emelkedés, ECB 25 bázispontos kamatemelés. https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
-  "lesson": "Az osztalékjogosultság és a készpénz jóváírása külön esemény.",
-  "dividendNote": "VHYL ex-dividend 2026-12-17, 0,530786 USD/egység, várható kifizetés december 29. (az előzetes Vanguard naptár január 4-et jelöl); készpénz még 0 Ft. https://dividendregistry.com/dividends/VHYL/",
-  "note": "December 16: Stock Analysis Amsterdam/Xetra záróárak; ECB 367,48. December 17: ECB 365,68; VWCE 166,46 záróár, VHYL 80,99 csak 17:24-es jegyzés, ezért a mai sor nem került a history tömbbe. Korábbi adatok és adatlicenc teljes körű ellenőrzése nyitott.",
+  "market": "Reuters december 18.: amerikai és európai részvényindexek emelkedtek, félvezetők gyengültek, japán jegybank kamatot emelt. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+  "lesson": "A napközbeni jegyzés nem helyettesíti a záróárat.",
+  "dividendNote": "Vanguard hivatalos adata: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.vanguard.co.uk/uk-fund-directory/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
+  "note": "December 17 VHYL 80,98 (Yahoo Finance és Investing), Stock Analysis 80,99 eltérés; VWCE 166,46; ECB 365,68. December 18 VWCE 169,28 (Yahoo, Stock Analysis), ECB 365,70, VHYL napközbeni 81,20 illetve 82,13; végleges sor nem rögzítve. Korábbi adatok és adatlicenc teljes körű ellenőrzése nyitott.",
   "preliminary": true
 }
