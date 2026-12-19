@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-18",
-  "status": "December 17-i záróárak pótolva; december 18-i VHYL záróár nem igazolt",
+  "reportDate": "2026-12-19",
+  "status": "Hétvége; december 18-i záróárak pótolva, korábbi történeti adatok részben ellenőrzöttek",
   "history": [
     [
       "2026-11-02",
@@ -240,11 +240,18 @@
       166.46,
       365.68,
       0
+    ],
+    [
+      "2026-12-18",
+      82.1,
+      169.28,
+      365.7,
+      0
     ]
   ],
-  "market": "Reuters december 18.: amerikai és európai részvényindexek emelkedtek, félvezetők gyengültek, japán jegybank kamatot emelt. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-  "lesson": "A napközbeni jegyzés nem helyettesíti a záróárat.",
+  "market": "Reuters december 18.: globális részvényindexek emelkedtek, STOXX 600 +1,1%, japán jegybank kamatot emelt. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+  "lesson": "A hétvégi jelentés dátuma nem új kereskedési nap.",
   "dividendNote": "Vanguard hivatalos adata: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.vanguard.co.uk/uk-fund-directory/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "December 17 VHYL 80,98 (Yahoo Finance és Investing), Stock Analysis 80,99 eltérés; VWCE 166,46; ECB 365,68. December 18 VWCE 169,28 (Yahoo, Stock Analysis), ECB 365,70, VHYL napközbeni 81,20 illetve 82,13; végleges sor nem rögzítve. Korábbi adatok és adatlicenc teljes körű ellenőrzése nyitott.",
+  "note": "December 18: VHYL 82,10 EUR Amsterdam, VWCE 169,28 EUR Xetra (Stock Analysis), ECB 365,70. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Korábbi történeti adatok és adatlicenc teljes körű ellenőrzése nyitott.",
   "preliminary": true
 }
