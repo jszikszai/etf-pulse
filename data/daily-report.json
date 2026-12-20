@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-19",
-  "status": "Hétvége; december 18-i záróárak pótolva, korábbi történeti adatok részben ellenőrzöttek",
+  "reportDate": "2026-12-20",
+  "status": "Vasárnap; nincs új kereskedési adat. December 18-i záróárak és ECB árfolyam újra ellenőrizve; korábbi adatok részben ellenőrzöttek.",
   "history": [
     [
       "2026-11-02",
@@ -249,9 +249,9 @@
       0
     ]
   ],
-  "market": "Reuters december 18.: globális részvényindexek emelkedtek, STOXX 600 +1,1%, japán jegybank kamatot emelt. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
-  "lesson": "A hétvégi jelentés dátuma nem új kereskedési nap.",
+  "market": "Reuters december 18.: Nasdaq +1,92%, európai részvények emelkedtek, japán jegybank kamatot emelt. A karácsonyi rövidített hét előtt az amerikai inflációs adatokra figyelnek. https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+  "lesson": "A hétvégi változatlan érték nem új piaci hozam.",
   "dividendNote": "Vanguard hivatalos adata: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.vanguard.co.uk/uk-fund-directory/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "December 18: VHYL 82,10 EUR Amsterdam, VWCE 169,28 EUR Xetra (Stock Analysis), ECB 365,70. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Korábbi történeti adatok és adatlicenc teljes körű ellenőrzése nyitott.",
+  "note": "December 18: VHYL 82,10 EUR Amsterdam, VWCE 169,28 EUR Xetra (Stock Analysis), ECB 365,70. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Korábbi történeti adatok és adatlicenc teljes körű ellenőrzése nyitott. December 20-án a pénteki záróárakat újra ellenőriztem. A VHYL alternatív november 2-i záróára 83,34 EUR, a rögzített bázis változatlan.",
   "preliminary": true
 }
