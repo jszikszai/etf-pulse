@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-23",
-  "status": "Előzetes: VHYL végleges záróára nem igazolt; VWCE záróár 170,36 EUR, ECB 366,83 HUF/EUR. Utolsó teljes adatsor december 22.",
+  "reportDate": "2026-12-25",
+  "status": "Karácsonyi szünnap; december 23-i közös záróadatsor ellenőrizve, december 24-i VHYL és ECB adat külön, Xetra új záróár nélkül.",
   "history": [
     [
       "2026-11-02",
@@ -261,11 +261,18 @@
       169.22,
       366.55,
       0
+    ],
+    [
+      "2026-12-23",
+      83.22,
+      170.36,
+      366.83,
+      0
     ]
   ],
-  "market": "Reuters december 23.: európai STOXX 600 +1%, amerikai indexek napközben enyhén emelkedtek, ázsiai chiprészvények nyomás alatt. https://www.reuters.com/business/finance/european-shares-rise-strength-banks-defence-stocks-2026-12-23/",
-  "lesson": "A napközbeni jegyzés nem azonos a végleges záróárral.",
-  "dividendNote": "Vanguard hivatalosan megerősítve: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "VHYL 83,22 EUR (15:15 CET), más napközbeni jegyzések 83,20–83,36 EUR; VWCE 170,36 EUR (17:35 CET); ECB EUR/HUF 366,83, EUR/USD 1,0678. Nem került új pont a history tömbbe. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Bázis változatlan; adatlicenc ellenőrzése nyitott.",
-  "preliminary": true
+  "market": "Reuters december 24.: S&P 500 +0,71%, Dow +0,86%, Nasdaq +0,63%; az USA–Kína kereskedelmi fegyverszünet meghosszabbítása támogatta a piacokat. https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+  "lesson": "Eltérő tőzsdei naptárak esetén külön kell kezelni a legfrissebb értékelést és a közös záróadatsort.",
+  "dividendNote": "Vanguard: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
+  "note": "December 24: VHYL 83,57 EUR, ECB 365,58 HUF/EUR és 1,0695 USD/EUR; VWCE utolsó záróár december 23: 170,36 EUR. Vegyes dátumú értékelés, nem új közös history pont. December 23: VHYL 83,22 EUR, VWCE 170,36 EUR, ECB 366,83. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Bázis változatlan; adatlicenc ellenőrzése nyitott.",
+  "preliminary": false
 }
