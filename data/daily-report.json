@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-25",
-  "status": "Karácsonyi szünnap; december 23-i közös záróadatsor ellenőrizve, december 24-i VHYL és ECB adat külön, Xetra új záróár nélkül.",
+  "reportDate": "2026-12-27",
+  "status": "Vasárnap, nincs új kereskedési adat; a december 24-i VHYL és ECB, valamint a december 23-i VWCE záróadat újra ellenőrizve.",
   "history": [
     [
       "2026-11-02",
@@ -270,9 +270,9 @@
       0
     ]
   ],
-  "market": "Reuters december 24.: S&P 500 +0,71%, Dow +0,86%, Nasdaq +0,63%; az USA–Kína kereskedelmi fegyverszünet meghosszabbítása támogatta a piacokat. https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
-  "lesson": "Eltérő tőzsdei naptárak esetén külön kell kezelni a legfrissebb értékelést és a közös záróadatsort.",
+  "market": "December 24-én az amerikai részvények emelkedtek, a STOXX 600 +0,19%-ot ért el. A kereskedelmi fegyverszünet meghosszabbítása és az olajár csökkenése támogathatta a hangulatot; az AI-chip korlátozások kockázatot jelentenek. https://www.reuters.com/world/china/european-shares-gain-us-china-trade-truce-optimism-lower-oil-2026-12-24/",
+  "lesson": "A hétvégi változatlan értékelés nem új kereskedési adatpont.",
   "dividendNote": "Vanguard: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "December 24: VHYL 83,57 EUR, ECB 365,58 HUF/EUR és 1,0695 USD/EUR; VWCE utolsó záróár december 23: 170,36 EUR. Vegyes dátumú értékelés, nem új közös history pont. December 23: VHYL 83,22 EUR, VWCE 170,36 EUR, ECB 366,83. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Bázis változatlan; adatlicenc ellenőrzése nyitott.",
+  "note": "December 24: VHYL 83,57 EUR, ECB 365,58 HUF/EUR és 1,0695 USD/EUR; VWCE utolsó záróár december 23: 170,36 EUR. Vegyes dátumú értékelés, nem új közös history pont. December 23: VHYL 83,22 EUR, VWCE 170,36 EUR, ECB 366,83. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://stockanalysis.com/quote/etr/VWCE/history/ ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Bázis változatlan; adatlicenc ellenőrzése nyitott. December 27-én a legutóbbi árak és az ECB referenciaárfolyam újra ellenőrizve; nincs új közös adatpont.",
   "preliminary": false
 }
