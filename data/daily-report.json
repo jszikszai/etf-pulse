@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-28",
-  "status": "Új közös záróadatsor; VWCE forráseltérés dokumentálva, az Investing.com dátumozott záróára használva.",
+  "reportDate": "2026-12-29",
+  "status": "Előzetes: új közös adatsor, eltérő záróárforrások; osztalék a hivatalos esedékesség napján virtuálisan elszámolva.",
   "history": [
     [
       "2026-11-02",
@@ -272,14 +272,21 @@
     [
       "2026-12-28",
       83.9,
-      171.48,
+      171.62,
       365.85,
       0
+    ],
+    [
+      "2026-12-29",
+      84.2,
+      172.28,
+      365.35,
+      30074.96121807578
     ]
   ],
-  "market": "Reuters: európai STOXX 600 +0,4%, energia és egészségügy támogatta; amerikai és ázsiai technológiai részvények nyomás alatt az AI-chip exportkorlátozások miatt. https://www.reuters.com/markets/europe/european-shares-muted-energy-gains-offset-tech-losses-2026-12-28/ https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/",
-  "lesson": "A dátumozott záróár és az utolsó jegyzés eltérhet; a forráseltérést dokumentálni kell.",
-  "dividendNote": "Vanguard: 0,5308 USD/egység, ex-date december 17., record date december 18., kifizetés december 29.; készpénz 0 Ft. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "December 28: VHYL 83,90 EUR (Stock Analysis és Vanguard), VWCE 171,48 EUR (Investing.com Xetra dátumozott záróár; Stock Analysis fejléc 171,62, történeti sor még hiányzik), ECB 365,85 HUF/EUR és 1,0677 USD/EUR. https://stockanalysis.com/quote/ams/VHYL/history/ ; https://uk.investing.com/etfs/vanguard-ftse-all-world-ucits-acc-historical-data?cid=1148060 ; https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html . Bázis változatlan; adatlicenc ellenőrzése nyitott.",
+  "market": "Reuters: ázsiai technológiai részvények javultak, európai piacok mérsékelten mozogtak, amerikai határidős indexek gyengültek a chipkorlátozások és kamatkilátások miatt. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
+  "lesson": "Az osztalék készpénzbe kerülése nem új hozam a korábban nyilvántartott követeléshez képest.",
+  "dividendNote": "Vanguard: 0,5308 USD/egység, ex-date 2026-12-17, payable date 2026-12-29. Virtuális HUF készpénz 30074.96; ECB 365,35 HUF/EUR és 1,0662 USD/EUR. Tényleges brókerjóváírás nincs, virtuális elszámolás. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
+  "note": "VHYL 84,20 Stock Analysis, Vanguard 84,238; VWCE 172,28 Investing.com, Stock Analysis 172,16. December 28 VWCE javítva 171,48-ról 171,62-re, mindkét történeti forrás egyezik. Bázis változatlan. https://stockanalysis.com/quote/ams/VHYL/history/ https://stockanalysis.com/quote/etr/VWCE/history/ https://uk.investing.com/etfs/vanguard-ftse-all-world-ucits-acc-historical-data?cid=1148060 https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
   "preliminary": true
 }
