@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-29",
-  "status": "Előzetes: új közös adatsor, eltérő záróárforrások; osztalék a hivatalos esedékesség napján virtuálisan elszámolva.",
+  "reportDate": "2026-12-30",
+  "status": "Részleges: mai ECB-adat elérhető, a VHYL végleges záróára nem igazolt, a VWCE forrásai eltérnek; utolsó közös zárás december 29.",
   "history": [
     [
       "2026-11-02",
@@ -278,15 +278,15 @@
     ],
     [
       "2026-12-29",
-      84.2,
-      172.28,
+      84.238,
+      172.16,
       365.35,
       30074.96121807578
     ]
   ],
-  "market": "Reuters: ázsiai technológiai részvények javultak, európai piacok mérsékelten mozogtak, amerikai határidős indexek gyengültek a chipkorlátozások és kamatkilátások miatt. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-  "lesson": "Az osztalék készpénzbe kerülése nem új hozam a korábban nyilvántartott követeléshez képest.",
+  "market": "Reuters: amerikai részvények gyengültek, STOXX 600 +0,16%, ázsiai piacok vegyesek, olaj több mint 2%-ot esett; Fed-jegyzőkönyv és technológiai kockázatok. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+  "lesson": "A forinterősödés az euróban elért nyereséget részben vagy teljesen ellensúlyozhatja.",
   "dividendNote": "Vanguard: 0,5308 USD/egység, ex-date 2026-12-17, payable date 2026-12-29. Virtuális HUF készpénz 30074.96; ECB 365,35 HUF/EUR és 1,0662 USD/EUR. Tényleges brókerjóváírás nincs, virtuális elszámolás. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "VHYL 84,20 Stock Analysis, Vanguard 84,238; VWCE 172,28 Investing.com, Stock Analysis 172,16. December 28 VWCE javítva 171,48-ról 171,62-re, mindkét történeti forrás egyezik. Bázis változatlan. https://stockanalysis.com/quote/ams/VHYL/history/ https://stockanalysis.com/quote/etr/VWCE/history/ https://uk.investing.com/etfs/vanguard-ftse-all-world-ucits-acc-historical-data?cid=1148060 https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+  "note": "December 29 VHYL 84,238 (Euronext), VWCE 172,16 (Investing.com, Yahoo, Stock Analysis). December 30 VHYL 84,41 utolsó kötés 16:49 CET, nem igazolt zárás; VWCE 173,06 Investing.com zárt jelzés, 173,14 Twelve Data post-market. ECB 363,48. Nem került új sor a history tömbbe. https://live.euronext.com/nb/product/etfs/IE00B8GKDB10-XAMS https://uk.investing.com/etfs/vanguard-ftse-all-world-ucits-acc-historical-data?cid=1148060 https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.hu.html",
   "preliminary": true
 }
