@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "reportDate": "2026-12-31",
-  "status": "December 30-i közös zárás ellenőrzött; december 31-i vegyes dátumú értékelés előzetes, Xetra utolsó zárás december 30.",
+  "reportDate": "2027-01-01",
+  "status": "Újévi piaczárás; nincs új napi adat. December 31-i VHYL-zárás több forrásból megerősítve; utolsó közös zárás december 30.",
   "history": [
     [
       "2026-11-02",
@@ -291,9 +291,9 @@
       30074.96121807578
     ]
   ],
-  "market": "Reuters: év végi amerikai részvénygyengülés, európai részvények enyhe esése, olaj- és rézár-emelkedés, inflációs aggodalmak; Ázsiában az AI-rali éves hatása. https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/",
-  "lesson": "A különböző tőzsdei naptárak miatt az év végi értékelés nem feltétlenül azonos napi záróárakon alapul.",
+  "market": "Újévkor a fő részvénypiacok zárva; az európai részvények 2026-ban negyedik egymást követő éves emelkedésüket érték el. Az infláció, olajárak és amerikai gazdaságpolitika továbbra is figyelendő. https://apnews.com/article/336451e25b4884a601ec0e85366b7543 https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/",
+  "lesson": "Ünnepnapon a változatlan utolsó ár nem új piaci hozam.",
   "dividendNote": "Vanguard: 0,5308 USD/egység, ex-date 2026-12-17, payable date 2026-12-29. Virtuális HUF készpénz 30074.96; ECB 365,35 HUF/EUR és 1,0662 USD/EUR. Tényleges brókerjóváírás nincs, virtuális elszámolás. https://www.nl.vanguard/professional/product/etf/equity/9506/ftse-all-world-high-dividend-yield-ucits",
-  "note": "December 30: VHYL 84,40 (Morningstar, Vanguard NL), VWCE 173,14 (Yahoo Finance, Stock Analysis, Twelve Data), ECB 363,48. December 31: VHYL 84,16–84,21 eltérő források, VWCE utolsó zárás december 30, ECB 364,45. Vegyes dátumú becslés nem került a history tömbbe. https://www.morningstar.com/etfs/xams/vhyl/historical-data https://stockanalysis.com/quote/etr/VWCE/history/ https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.hu.html",
+  "note": "VHYL 2026-12-31: 84,16 EUR (Stock Analysis, Investing.com, Yahoo); VWCE Xetra 2026-12-30: 173,14 EUR (Morningstar); ECB 2026-12-31: 364,45. Vegyes dátumú értékelés, ezért history változatlan. https://stockanalysis.com/quote/ams/VHYL/history/ https://www.morningstar.com/etfs/xetr/vwce/historical-data https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-huf.en.html",
   "preliminary": true
 }
